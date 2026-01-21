@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>Find Artifact Locations</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <meta name="theme-color" content="#704828"/>
+  <style>
+    body{margin:0;font-family:system-ui;background:#A87850;color:#fff}
+    header{padding:16px;font-size:20px;font-weight:800;text-align:center;letter-spacing:.2px}
+    .wrap{padding:16px;max-width:980px;margin:0 auto}
+    .grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+    button{padding:16px 12px;border:0;border-radius:16px;
+      font-size:16px;font-weight:800;background:#704828;color:#fff}
+    button:active{transform:scale(.99)}
+    .viewer{display:none}
+    .topbar{display:flex;gap:12px;align-items:center;margin-bottom:12px}
+    #back{background:#5a3a20}
+    h3{margin:0;font-size:18px}
+    img{width:100%;border-radius:16px;background:#00000022}
+    .hint{opacity:.9;font-size:12.5px;margin-top:10px;line-height:1.35}
+  </style>
+</head>
+<body>
+<header>Find Artifact Locations</header>
+<main class="wrap">
+  <section id="home">
+    <div class="grid">
+      <button data-key="Fossils">Fossils</button>
+      <button data-key="Shark Teeth">Shark Teeth</button>
+      <button data-key="Arrowheads">Arrowheads</button>
+      <button data-key="Obsidian">Obsidian</button>
+      <button data-key="Historical House Items">Historical house items</button>
+      <button data-key="Precious Stones">Precious stones</button>
+    </div>
+    <div class="hint">Install: iPhone (Safari → Share → Add to Home Screen) • Android (Chrome → Install app)</div>
+  </section>
+
+  <section id="viewer" class="viewer">
+    <div class="topbar">
+      <button id="back">← Back to Home Screen</button>
+      <h3 id="title"></h3>
+    </div>
+    <img id="img" alt="Category slide"/>
+  </section>
+</main>
+<script src="app.js"></script>
+</body>
+</html>
